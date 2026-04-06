@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        .btn{
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+            margin-left: 40px;
+        }
+        .colors{
+            display: flex;
+            gap: 20px;
+            
+        }
+        .color{
+            border: 1px solid;
+            width: 30px;
+            height: 30px;
+        }
+        .red{
+            background-color: red;
+            border-radius: 5px;
+        }
+        .blue{
+            background-color: blue;
+            border-radius: 5px;
+        }
+        .green{
+            background-color: green;
+            border-radius: 5px;
+        }
+        canvas{
+            border: 1px solid ;
+            box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>Exceldraw</h1>
+    <canvas id="canvas"></canvas>
+    <div class="btn">
+        <button id="square" style="font-size: 20px;">🔳</button>
+        <button id="rect" style="font-size: 20px;">▭</button>
+        <button id="circle" style="font-size: 20px;">⭕️</button>
+        <button id="del" style="font-size: 25px;">␡</button>
+        <button id="undo" style="font-size: 20px;">↩️</button>
+        <button id="redo" style="font-size: 20px;">↪️</button>
+        <input type="range" min="0" max="10" id="volume">
+        <button id="pen">Pen</button>
+        <button id="high">HighLight</button>
+        <button id="eraser">Eraser</button>
+        
+
+        <div class="colors">
+
+            <div class="red color" id="red"></div>
+            <div class="blue color" id="blue"></div>
+            <div class="green color" id="green"> </div>
+            <input id="colorpick" type="color" style="height: 35px;width: 35px;">
+
+        </div>
+    </div>
+    <script src="01_script.js"></script>
+</body>
+</html>
